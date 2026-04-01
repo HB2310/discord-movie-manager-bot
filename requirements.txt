@@ -1,0 +1,7 @@
+discord.py[voice]
+openai-whisper
+yt-dlp
+python-dotenv
+pydub
+requests
+PyNaCl
